@@ -1,0 +1,84 @@
+S3 Nominal   coll=100 minsep=0.05 (min 0.00) wp=4.08 oracle=1.32e+01 cert=0.0112 slack=0.0000 infeas=0.000
+S3 D-CBF     coll=0 minsep=1.46 (min 0.87) wp=1.89 oracle=7.74e-03 cert=0.0112 slack=0.0000 infeas=0.002
+S3 S-CBF     coll=0 minsep=1.55 (min 0.76) wp=1.88 oracle=4.76e-03 cert=0.0112 slack=0.0000 infeas=0.003
+S3 J-CBF     coll=0 minsep=1.63 (min 1.22) wp=1.78 oracle=1.04e-03 cert=0.0112 slack=0.0000 infeas=0.006
+S3 WC-RCBF   coll=0 minsep=2.76 (min 2.50) wp=0.65 oracle=1.78e-07 cert=0.0225 slack=0.0000 infeas=0.139
+S3 Proposed  coll=0 minsep=2.15 (min 2.02) wp=1.25 oracle=8.17e-05 cert=0.0417 slack=0.0081 infeas=0.054
+TJ=0.0 D-CBF         15s fail=0 p1=1.28 oracle=2.50e-03 wp=3.29 cert=0.0024
+TJ=0.0 S-CBF         15s fail=0 p1=1.35 oracle=4.16e-04 wp=3.22 cert=0.0024
+TJ=0.0 J-CBF         16s fail=0 p1=1.38 oracle=2.57e-04 wp=3.19 cert=0.0024
+TJ=0.0 WC-RCBF       18s fail=0 p1=2.22 oracle=5.41e-06 wp=2.43 cert=0.0059
+TJ=0.0 Proposed      17s fail=0 p1=1.90 oracle=2.18e-05 wp=2.67 cert=0.0072
+TJ=0.1 D-CBF         16s fail=0 p1=1.16 oracle=9.88e-04 wp=3.26 cert=0.0024
+TJ=0.1 S-CBF         17s fail=0 p1=1.29 oracle=6.65e-04 wp=3.26 cert=0.0024
+TJ=0.1 J-CBF         17s fail=0 p1=1.38 oracle=2.69e-04 wp=3.21 cert=0.0024
+TJ=0.1 WC-RCBF       17s fail=0 p1=2.50 oracle=9.96e-07 wp=2.04 cert=0.0051
+TJ=0.1 Proposed      16s fail=0 p1=1.89 oracle=2.24e-05 wp=2.60 cert=0.0072
+TJ=0.2 D-CBF         16s fail=0 p1=1.13 oracle=9.72e-04 wp=3.19 cert=0.0024
+TJ=0.2 S-CBF         16s fail=0 p1=1.33 oracle=4.38e-04 wp=3.25 cert=0.0024
+TJ=0.2 J-CBF         16s fail=0 p1=1.43 oracle=2.39e-04 wp=3.30 cert=0.0024
+TJ=0.2 WC-RCBF       16s fail=0 p1=2.51 oracle=1.71e-07 wp=1.74 cert=0.0049
+TJ=0.2 Proposed      17s fail=0 p1=2.05 oracle=2.25e-05 wp=2.58 cert=0.0073
+TJ=0.3 D-CBF         15s fail=0 p1=1.16 oracle=2.38e-03 wp=3.15 cert=0.0024
+TJ=0.3 S-CBF         15s fail=0 p1=1.29 oracle=5.94e-04 wp=3.24 cert=0.0024
+TJ=0.3 J-CBF         15s fail=0 p1=1.44 oracle=2.63e-04 wp=3.22 cert=0.0024
+TJ=0.3 WC-RCBF       17s fail=0 p1=2.51 oracle=4.48e-08 wp=1.57 cert=0.0048
+TJ=0.3 Proposed      17s fail=0 p1=2.07 oracle=2.37e-05 wp=2.55 cert=0.0082
+TJ=0.3 WC-RCBF/J     18s fail=0 p1=2.51 oracle=4.48e-08 wp=1.57 cert=0.0048
+TJ=0.3 Proposed/J    18s fail=0 p1=2.07 oracle=2.37e-05 wp=2.55 cert=0.0082
+TJ=0.45 D-CBF         15s fail=0 p1=1.26 oracle=9.25e-04 wp=3.31 cert=0.0024
+TJ=0.45 S-CBF         16s fail=0 p1=1.38 oracle=4.48e-04 wp=3.19 cert=0.0024
+TJ=0.45 J-CBF         17s fail=0 p1=1.39 oracle=2.81e-04 wp=3.11 cert=0.0024
+TJ=0.45 WC-RCBF       20s fail=0 p1=2.51 oracle=4.20e-08 wp=2.00 cert=0.0099
+TJ=0.45 Proposed      17s fail=0 p1=2.10 oracle=2.21e-05 wp=2.33 cert=0.3144
+TJ=0.45 WC-RCBF/J     21s fail=0 p1=2.51 oracle=4.02e-08 wp=2.00 cert=0.0049
+TJ=0.45 Proposed/J    19s fail=0 p1=2.09 oracle=1.99e-05 wp=2.50 cert=0.1710
+TJ=0.6 D-CBF         15s fail=1 p1=1.22 oracle=2.12e-03 wp=3.26 cert=0.0024
+TJ=0.6 S-CBF         15s fail=0 p1=1.21 oracle=4.88e-04 wp=3.25 cert=0.0024
+TJ=0.6 J-CBF         15s fail=0 p1=1.51 oracle=2.73e-04 wp=3.22 cert=0.0024
+swarmsim.py:458: RuntimeWarning: overflow encountered in multiply
+  expo = np.minimum(1.0, R_["Bh"] * np.exp(np.minimum(R_["lp"], 700)))
+TJ=0.6 WC-RCBF       21s fail=0 p1=2.51 oracle=5.23e-08 wp=1.60 cert=4.6922
+TJ=0.6 Proposed      17s fail=0 p1=2.15 oracle=1.52e-05 wp=2.20 cert=14.4494
+TJ=0.6 WC-RCBF/J     22s fail=0 p1=2.51 oracle=5.70e-08 wp=1.79 cert=0.3532
+TJ=0.6 Proposed/J    19s fail=0 p1=2.17 oracle=1.62e-05 wp=2.17 cert=8.8076
+lam=0.0 D-CBF         17s fail=0 p1=1.43 oracle=3.31e-04 wp=3.23 cert=0.0024
+lam=0.0 S-CBF         15s fail=0 p1=1.49 oracle=2.24e-04 wp=3.20 cert=0.0024
+lam=0.0 J-CBF         16s fail=0 p1=1.49 oracle=2.24e-04 wp=3.20 cert=0.0024
+lam=0.0 WC-RCBF       16s fail=0 p1=2.51 oracle=5.27e-08 wp=1.53 cert=0.0048
+lam=0.0 Proposed      17s fail=0 p1=1.98 oracle=2.36e-05 wp=2.69 cert=0.0073
+lam=0.25 D-CBF         15s fail=0 p1=1.30 oracle=4.33e-04 wp=3.28 cert=0.0024
+lam=0.25 S-CBF         14s fail=0 p1=1.40 oracle=3.03e-04 wp=3.26 cert=0.0024
+lam=0.25 J-CBF         14s fail=0 p1=1.37 oracle=2.31e-04 wp=3.22 cert=0.0024
+lam=0.25 WC-RCBF       16s fail=0 p1=2.51 oracle=4.39e-08 wp=1.55 cert=0.0048
+lam=0.25 Proposed      15s fail=0 p1=2.11 oracle=2.24e-05 wp=2.65 cert=0.0079
+lam=0.5 D-CBF         15s fail=0 p1=1.16 oracle=2.38e-03 wp=3.15 cert=0.0024
+lam=0.5 S-CBF         14s fail=0 p1=1.29 oracle=5.94e-04 wp=3.24 cert=0.0024
+lam=0.5 J-CBF         15s fail=0 p1=1.44 oracle=2.63e-04 wp=3.22 cert=0.0024
+lam=0.5 WC-RCBF       17s fail=0 p1=2.51 oracle=4.48e-08 wp=1.57 cert=0.0048
+lam=0.5 Proposed      17s fail=0 p1=2.07 oracle=2.37e-05 wp=2.55 cert=0.0082
+lam=1.0 D-CBF         14s fail=0 p1=1.00 oracle=2.24e-03 wp=3.22 cert=0.0024
+lam=1.0 S-CBF         15s fail=0 p1=1.16 oracle=2.86e-03 wp=3.22 cert=0.0024
+lam=1.0 J-CBF         15s fail=0 p1=1.41 oracle=2.79e-04 wp=3.19 cert=0.0024
+lam=1.0 WC-RCBF       18s fail=0 p1=2.51 oracle=4.73e-08 wp=1.64 cert=0.0048
+lam=1.0 Proposed      16s fail=0 p1=2.00 oracle=2.24e-05 wp=2.64 cert=0.0096
+lam=1.5 D-CBF         15s fail=2 p1=0.70 oracle=1.69e-02 wp=3.25 cert=0.0024
+lam=1.5 S-CBF         14s fail=0 p1=1.03 oracle=2.64e-03 wp=3.27 cert=0.0024
+lam=1.5 J-CBF         15s fail=0 p1=1.34 oracle=3.21e-04 wp=3.16 cert=0.0024
+lam=1.5 WC-RCBF       18s fail=0 p1=2.51 oracle=4.78e-08 wp=1.80 cert=0.0048
+lam=1.5 Proposed      16s fail=0 p1=2.04 oracle=2.33e-05 wp=2.54 cert=0.0111
+lam=2.0 D-CBF         14s fail=1 p1=0.85 oracle=1.19e-02 wp=3.25 cert=0.0024
+lam=2.0 S-CBF         16s fail=0 p1=0.94 oracle=5.97e-03 wp=3.30 cert=0.0024
+lam=2.0 J-CBF         16s fail=0 p1=1.44 oracle=3.56e-04 wp=3.06 cert=0.0024
+lam=2.0 WC-RCBF       18s fail=0 p1=2.51 oracle=4.93e-08 wp=1.98 cert=0.0048
+lam=2.0 Proposed      17s fail=0 p1=1.90 oracle=2.43e-05 wp=2.52 cert=0.0256
+lam_hat=0.0 cert=0.0078 oracle=3.46e-05 fail=0 wp=2.73
+lam_hat=0.25 cert=0.0082 oracle=2.54e-05 fail=0 wp=2.56
+lam_hat=0.5 cert=0.0081 oracle=2.29e-05 fail=0 wp=2.61
+lam_hat=1.0 cert=0.0095 oracle=2.17e-05 fail=0 wp=2.49
+lam_hat=1.5 cert=0.0093 oracle=1.84e-05 fail=0 wp=2.53
+sJ_hat=0.15 cert=0.0076 oracle=2.94e-05 fail=0 wp=2.60
+sJ_hat=0.225 cert=0.0077 oracle=2.56e-05 fail=0 wp=2.56
+sJ_hat=0.3 cert=0.0081 oracle=2.29e-05 fail=0 wp=2.61
+sJ_hat=0.375 cert=0.0100 oracle=1.98e-05 fail=0 wp=2.60
+sJ_hat=0.45 cert=0.1091 oracle=1.74e-05 fail=0 wp=2.49

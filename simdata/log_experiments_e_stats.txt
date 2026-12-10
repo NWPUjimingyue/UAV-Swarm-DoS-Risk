@@ -1,0 +1,14 @@
+Wilcoxon oracle Nominal              vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle D-CBF                vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle S-CBF                vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle J-CBF                vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle WC-RCBF              vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle Proposed w/o eps_phi vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle Proposed w/o eps_n   vs Proposed: p = 8.15e-13, Holm 2.45e-12
+Wilcoxon oracle Proposed w/o jumps   vs Proposed: p = 1.23e-06, Holm 1.23e-06
+Wilcoxon oracle ORCA-1.0             vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle ORCA-2.5             vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Wilcoxon oracle ORCA-1.0+Proposed    vs Proposed: p = 9.31e-08, Holm 1.86e-07
+Wilcoxon oracle ORCA-2.5+Proposed    vs Proposed: p = 3.90e-18, Holm 4.68e-17
+Friedman oracle: chi2 = 676.2, p = 9.38e-142, CD = 1.05 over 100 runs; ranks D-CBF 6.52, S-CBF 6.06, J-CBF 5.42, ORCA-1.0 8.00, ORCA-2.5 2.98, WC-RCBF 1.00, Proposed 4.00, ORCA-2.5+Proposed 2.02
+Friedman wp: chi2 = 462.6, p = 8.69e-96, CD = 1.05 over 100 runs; ranks D-CBF 3.87, S-CBF 3.91, J-CBF 4.23, ORCA-1.0 1.00, ORCA-2.5 3.92, WC-RCBF 7.79, Proposed 6.12, ORCA-2.5+Proposed 5.17

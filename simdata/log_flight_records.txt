@@ -1,0 +1,7 @@
+FLY139 1065 s, 7 records
+FLY140 623 s, 4 records
+11 records, 830 s in total, longest 418 s
+fit: sigma=0.0618 lambda=0.768 sJ=0.0629  Brownian sigma=0.0834  AIC gain 351
+bootstrap 95% intervals [[0.0317, 0.1992, 0.0249], [0.0758, 7.4045, 0.1069]]
+inflation 1.378 (bootstrap limit), 1.030 (point estimates); calibrated {'sig': np.float64(0.0852057284036305), 'lam': np.float64(0.7680138418634692), 'sJ': np.float64(0.08674704882543138)}
+wrote simdata/flight.pkl in 271 s

@@ -1,0 +1,5 @@
+c=2e-08  fail=0 coll=0 minsep=2.733 (min 2.501) wp=0.529 oracle=2.029e-07 cert=0.00005 init=0.00001 cd=0.00002 slack=0.00001 infeas=0.0693  [44 s]
+c=2e-07  fail=0 coll=0 minsep=2.638 (min 2.329) wp=0.695 oracle=1.111e-06 cert=0.00044 init=0.00011 cd=0.00022 slack=0.00010 infeas=0.0633  [45 s]
+c=2e-06  fail=0 coll=0 minsep=2.428 (min 2.153) wp=0.966 oracle=9.128e-06 cert=0.00424 init=0.00112 cd=0.00224 slack=0.00088 infeas=0.0587  [46 s]
+c=2e-05  fail=0 coll=0 minsep=2.151 (min 2.021) wp=1.245 oracle=8.166e-05 cert=0.04171 init=0.01120 cd=0.02240 slack=0.00811 infeas=0.0541  [45 s]
+c=0.0002  fail=0 coll=0 minsep=1.872 (min 1.700) wp=1.544 oracle=7.174e-04 cert=0.40679 init=0.11200 cd=0.22400 slack=0.07079 infeas=0.0492  [45 s]

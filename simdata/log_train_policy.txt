@@ -1,0 +1,26 @@
+[start spacing 1.5 m, seed 101] BC: 76800 samples, mse=0.0016, 2s
+BC policy: return=-1.530 wp=1.84 col=0.641
+it   0 R_center=-2.166 wp=1.88 col=0.719 R_pop=-1.610
+it   5 R_center=-1.355 wp=1.12 col=0.438 R_pop=-1.251
+it  10 R_center=-0.643 wp=0.84 col=0.281 R_pop=-1.529
+it  15 R_center=-1.612 wp=1.00 col=0.438 R_pop=-1.333
+it  20 R_center=-1.394 wp=1.16 col=0.500 R_pop=-1.246
+it  25 R_center=-0.499 wp=0.94 col=0.250 R_pop=-1.278
+it  30 R_center=-0.416 wp=0.91 col=0.250 R_pop=-1.144
+it  35 R_center=-0.423 wp=0.69 col=0.188 R_pop=-1.132
+it  40 R_center=-0.328 wp=0.78 col=0.219 R_pop=-0.991
+it  45 R_center=-1.325 wp=0.72 col=0.406 R_pop=-1.096
+ES done 136s
+[start spacing 2.5 m, seed 101] BC: 76800 samples, mse=0.0017, 4s
+BC policy: return=-1.574 wp=1.67 col=0.633
+it   0 R_center=-1.573 wp=1.94 col=0.688 R_pop=-1.501
+it   5 R_center=-0.714 wp=1.38 col=0.312 R_pop=-1.033
+it  10 R_center=-1.150 wp=0.59 col=0.250 R_pop=-0.840
+it  15 R_center=0.049 wp=0.88 col=0.094 R_pop=-0.727
+it  20 R_center=-0.289 wp=0.72 col=0.219 R_pop=-0.634
+it  25 R_center=-0.765 wp=0.78 col=0.344 R_pop=-0.701
+it  30 R_center=-1.265 wp=0.59 col=0.344 R_pop=-0.688
+it  35 R_center=-0.637 wp=0.69 col=0.312 R_pop=-0.653
+it  40 R_center=-0.292 wp=0.44 col=0.156 R_pop=-0.383
+it  45 R_center=-0.998 wp=0.34 col=0.219 R_pop=-0.557
+ES done 143s

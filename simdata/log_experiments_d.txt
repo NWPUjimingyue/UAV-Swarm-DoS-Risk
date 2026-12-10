@@ -1,0 +1,4 @@
+Proposed w/o eps_phi         fail=0 coll=0 minsep=1.87 (min 1.70) wp=1.66 oracle=7.12e-04 cert=0.0112 slack=0.0000 infeas=0.029  [74 s]
+Proposed w/o eps_n           fail=0 coll=0 minsep=1.90 (min 1.46) wp=1.31 oracle=1.14e-04 cert=0.0112 slack=0.0000 infeas=0.022  [72 s]
+Proposed w/o jumps           fail=0 coll=0 minsep=2.11 (min 1.96) wp=1.23 oracle=9.48e-05 cert=0.0112 slack=0.0000 infeas=0.052  [73 s]
+Proposed min{Phi,Phi_J}      fail=0 coll=0 minsep=2.15 (min 2.02) wp=1.25 oracle=8.17e-05 cert=0.0417 slack=0.0081 infeas=0.054  [72 s]

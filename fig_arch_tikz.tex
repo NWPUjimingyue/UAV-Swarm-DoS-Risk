@@ -1,0 +1,121 @@
+% Fig. 1: architecture of the swarm with the safety layer, drawn with TikZ in the fonts of the manuscript (STIX).
+% Build: pdflatex fig_arch_tikz.tex  (fig_arch.py runs this and copies the result to figs/fig_arch.pdf)
+\documentclass[border=1pt]{standalone}
+\usepackage{stix}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,decorations.pathmorphing}
+
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{prop}{HTML}{9B2D30}
+\definecolor{info}{HTML}{274A78}
+\definecolor{risk}{HTML}{9B2D30}
+\definecolor{ho}{HTML}{2B4A6F}
+\definecolor{gr}{HTML}{555555}
+\definecolor{lgr}{HTML}{F2F2F2}
+\definecolor{acq}{HTML}{F6EEE2}
+
+% top-view quadrotor: #1 position, #2 colour, #3 scale
+\newcommand{\quadrotor}[3]{%
+  \begin{scope}[shift={#1}, scale=#3]
+    \draw[ink, line width=0.55pt] (-0.22,-0.22) -- (0.22,0.22) (-0.22,0.22) -- (0.22,-0.22);
+    \foreach \sx/\sy in {1/1,1/-1,-1/1,-1/-1}{\draw[#2, line width=0.55pt, fill=white] (0.22*\sx,0.22*\sy) circle (0.13);}
+    \fill[#2] (0,0) circle (0.06);
+  \end{scope}}
+% panel label below a panel, in the size of the panel labels of the other figures
+\newcommand{\panel}[1]{\fontsize{8.5}{10}\selectfont #1}
+
+\tikzset{
+  >={Stealth[length=4.2pt,width=3.2pt]},
+  blk/.style={draw=ink, line width=0.6pt, rounded corners=1.2pt, fill=white, minimum height=11.5mm, align=center,
+              inner sep=2.5pt, font=\footnotesize},
+  sig/.style={->, line width=0.6pt, draw=ink, rounded corners=0.8pt},
+  isig/.style={->, line width=0.6pt, draw=info, rounded corners=0.8pt},
+  rsig/.style={->, line width=0.6pt, draw=risk, rounded corners=0.8pt},
+  lab/.style={font=\scriptsize, inner sep=1.3pt},
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm]
+
+% ------------------------------------------------------------------ (a) scene
+\node at (2.30, -3.38) {\panel{(a) Jammed swarm}};
+\begin{scope}[shift={(2.45,0)}]
+  % error envelopes of the predictions (radius grows with the AoI)
+  \draw[info, dashed, line width=0.45pt, fill=info!7] (-1.75, 0.0) circle (0.40);
+  \draw[info, dashed, line width=0.45pt, fill=info!7] ( 0.0,-1.75) circle (0.32);
+  \draw[prop, dashed, line width=0.45pt, fill=prop!6] ( 0.0, 1.80) circle (0.60);
+  % links (horizontal and vertical)
+  \draw[isig] (-1.30, 0.0) -- (-0.42, 0.0) node[midway, above, lab] {$x_j(\bar t_{ij})$} node[midway, below, lab] {$\tau_{ij}$};
+  \draw[isig] ( 0.0,-1.38) -- ( 0.0,-0.42) node[midway, right, lab] {$x_{j'}(\bar t_{ij'})$};
+  \draw[prop, line width=0.6pt, dashed] (0.0, 0.42) -- (0.0, 1.15);
+  \draw[prop, line width=0.9pt] (0.0,0.78) ++(-0.11,-0.11) -- ++(0.22,0.22) ++(-0.22,0) -- ++(0.22,-0.22);
+  \node[lab, anchor=east] at (-0.17, 0.78) {blocked};
+  % vehicles
+  \quadrotor{(0,0)}{prop}{1.0}
+  \quadrotor{(-1.75,0.0)}{info}{0.85}
+  \quadrotor{(0.0,-1.75)}{info}{0.85}
+  \quadrotor{(0.0,1.80)}{gr}{0.85}
+  \node[font=\footnotesize] at (0.42,-0.30) {$i$};
+  \node[font=\footnotesize] at (-1.75, 0.60) {$j$};
+  \node[font=\footnotesize] at (0.52,-1.98) {$j'$};
+  % jammer aimed at the link to a further neighbor (grey, not labelled)
+  \begin{scope}[shift={(1.10,1.02)}]
+    \draw[ink, line width=0.65pt] (0,-0.35) -- (0,0.15) (-0.14,0.32) -- (0,0.15) -- (0.14,0.32) (-0.18,-0.35) -- (0.18,-0.35);
+    \foreach \r in {0.30,0.46,0.62}{\draw[prop, line width=0.5pt] (0,0.15) ++(125:\r) arc (125:185:\r);}
+    \node[lab, anchor=west, align=left] at (0.20,-0.18) {DoS\\jammer};
+  \end{scope}
+  % disturbances
+  \foreach \yy in {1.05,1.30,1.55}{
+    \draw[->, gr, line width=0.5pt, decorate, decoration={snake, amplitude=0.6pt, segment length=4pt, post length=3pt}]
+      (-2.25,\yy) -- (-1.30,\yy);}
+  \node[lab, align=center, anchor=south] at (-1.78, 1.68) {disturbance\\(jumps)};
+  % inset: AoI of one link under jamming
+  \begin{scope}[shift={(-2.30,-2.66)}]
+    \fill[prop!12] (0.62,0) rectangle (1.12,1.02);
+    \node[lab, text=prop] at (0.87,1.15) {jamming};
+    \draw[->, ink, line width=0.45pt] (0,0) -- (1.80,0) node[right, lab] {$t$};
+    \draw[->, ink, line width=0.45pt] (0,0) -- (0,1.40) node[left, lab] {$\tau_{ij}$};
+    \draw[ink, dashed, line width=0.45pt] (0,0.80) -- (1.72,0.80) node[pos=0, left, lab] {$\bar\tau$};
+    \draw[info, line width=0.7pt, line join=round] (0,0.05) -- (0.20,0.25) -- (0.20,0.05) -- (0.40,0.25) -- (0.40,0.05) -- (0.60,0.25)
+      -- (0.60,0.05) -- (1.20,0.65) -- (1.20,0.05) -- (1.40,0.25) -- (1.40,0.05) -- (1.62,0.27);
+  \end{scope}
+\end{scope}
+
+% ------------------------------------------------------------------ (b) safety layer
+\node at (10.45, -3.38) {\panel{(b) Safety layer of UAV $i$}};
+\node[blk, minimum width=22mm, fill=info!9] (pred) at (6.95, 0) {prediction and\\ moment bound $\Phi_{ij}$};
+\node[blk, minimum width=19mm, fill=info!9] (marg) at (9.60, 0) {AoI margins\\ $\varepsilon_\phi,\ \varepsilon_n$};
+\node[blk, minimum width=28mm, fill=lgr] (qp) at (12.45, 0) {robust QP\\ $\min_{u\in\mathcal U}\|u-u_i^{\mathrm{nom}}\|^2$\\ s.t.\ $\hat h_{ij}(u)\ge0$};
+\node[blk, minimum width=15mm, fill=white] (uav) at (15.30, 0) {UAV $i$\\ dynamics};
+\node[blk, minimum width=36mm, fill=prop!8] (ledger) at (9.60, 1.85) {online risk bound\\ $\mathbb{P}(t_{\mathrm c}\le T)\le\mathbb{E}[\text{accumulated risk}]$};
+\node[blk, minimum width=19mm, fill=white] (plan) at (15.30, 1.85) {planner or\\ learned policy};
+\node[blk, minimum width=19mm, fill=acq] (vosi) at (9.60, -1.85) {VoSI requests\\ $\mathrm{VoSI}_{ij}\ge\eta$};
+\node[blk, minimum width=32mm, fill=ho!8] (nerve) at (12.65, -1.85) {\hspace*{10.5mm}safety nerve\\ \hspace*{10.5mm}conflicts of order $\le3$};
+% triangle of a triadic conflict inside the nerve block: UAV i within the triangle of three neighbors
+\begin{scope}[shift={($(nerve.west)+(0.58,-0.04)$)}]
+  \fill[ho!28] (90:0.34) -- (210:0.34) -- (330:0.34) -- cycle;
+  \draw[ho, line width=0.5pt] (90:0.34) -- (210:0.34) -- (330:0.34) -- cycle;
+  \foreach \a in {90,210,330}{\draw[ho, line width=0.5pt, fill=white] (\a:0.34) circle (0.055);}
+  \fill[prop] (0,0) circle (0.05);
+\end{scope}
+% signals
+\draw[isig] (4.66,0.0) -- (pred.west) node[pos=0.36, above, lab] {$x_j(\bar t_{ij})$} node[pos=0.36, below, lab] {$\tau_{ij}$};
+\draw[sig] (pred) -- (marg);
+\draw[sig] (marg) -- (qp);
+\draw[sig] (qp) -- (uav) node[pos=0.74, above, lab] {$u_i$};
+\draw[sig] (plan.south) -- ++(0,-4.4mm) -| ([xshift=8mm]qp.north) node[pos=0.22, above, lab] {$u_i^{\mathrm{nom}}$};
+\draw[sig] (uav.east) -- ++(4mm,0) |- (7.30,2.98) -- ([xshift=3.5mm]pred.north) node[pos=0.50, left, lab] {$x_i$};
+\draw[rsig] (marg.north) -- (ledger.south) node[midway, left, lab] {$R^{\mathrm c}_{ij},R^{\mathrm d}_{ij}$};
+\draw[rsig] ([xshift=-2mm]qp.north) |- (ledger.east) node[pos=0.27, right, lab] {$R^{\mathrm s}_{ij}$};
+\draw[isig] (marg) -- (vosi) node[midway, left, lab] {$b_{ij}(\tau)$};
+\draw[isig] (vosi.west) -- (4.66,-1.85) node[pos=0.5, above, lab] {requests to neighbors};
+\draw[sig, draw=ho] ([xshift=2mm]qp.south) -- ([xshift=2mm]qp.south |- nerve.north) node[midway, right, lab] {infeasible rows};
+% safety layer boundary
+\begin{scope}[on background layer]
+  \node[draw=gr, dashed, line width=0.5pt, rounded corners=2pt, inner xsep=2.2mm, inner ysep=2.6mm,
+        fit=(pred) (marg) (qp) (vosi) (nerve) (ledger)] (layer) {};
+\end{scope}
+\node[lab, text=gr, anchor=south west] at ([xshift=0.8mm,yshift=0.6mm]layer.south west) {safety layer (Algorithm 1)};
+\end{tikzpicture}
+\end{document}

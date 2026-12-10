@@ -1,0 +1,43 @@
+AI [ai_train] Learned           coll=100 minsep=0.16 wp=1.35 oracle=5.72e+00 cert=0.0112 slack=0.0000
+AI [ai_train] Learned+J-CBF     coll=0 minsep=1.77 wp=0.84 oracle=6.03e-04 cert=0.0112 slack=0.0000
+AI [ai_train] Learned+Proposed  coll=0 minsep=2.21 wp=0.61 oracle=4.24e-05 cert=0.0504 slack=0.0168
+AI [ai_train_s25] Learned           coll=86 minsep=0.33 wp=0.65 oracle=3.10e+00 cert=0.0112 slack=0.0000
+AI [ai_train_s25] Learned+J-CBF     coll=2 minsep=1.75 wp=0.44 oracle=2.91e-02 cert=0.0112 slack=0.0000
+swarmsim.py:458: RuntimeWarning: overflow encountered in multiply
+  expo = np.minimum(1.0, R_["Bh"] * np.exp(np.minimum(R_["lp"], 700)))
+AI [ai_train_s25] Learned+Proposed  coll=1 minsep=2.14 wp=0.42 oracle=1.05e-02 cert=0.4089 slack=0.3753
+S1 D-CBF minsep=2.00 oracle=3.45e-05 cert=2.80e-04 slack=0.00e+00
+S1 J-CBF minsep=2.02 oracle=2.96e-05 cert=2.80e-04 slack=0.00e+00
+S1 Proposed minsep=2.47 oracle=1.69e-06 cert=9.13e-04 slack=7.29e-05
+S2 Nominal minsep=0.00 coll=1
+S2 D-CBF minsep=0.81 coll=0
+S2 J-CBF minsep=1.25 coll=0
+S2 Proposed minsep=2.11 coll=0
+('every', None)   16s req=19.95 wp=1.34 risk=0.0414 dev=5.47 fail=0
+('vosi', 0.005)   15s req=10.50 wp=1.23 risk=0.0413 dev=5.61 fail=0
+('vosi', 0.01)   15s req=10.58 wp=1.12 risk=0.0421 dev=5.79 fail=0
+('vosi', 0.02)   16s req=10.49 wp=1.28 risk=0.0443 dev=5.51 fail=0
+('vosi', 0.04)   14s req=10.53 wp=1.27 risk=0.0444 dev=5.55 fail=0
+('periodic', 0.1)   15s req=11.69 wp=1.02 risk=0.0505 dev=6.35 fail=0
+('periodic', 0.15)   14s req=8.63 wp=1.10 risk=0.0570 dev=6.46 fail=0
+('periodic', 0.2)   15s req=6.96 wp=1.01 risk=0.1662 dev=7.27 fail=0
+('periodic', 0.3)   16s req=4.76 wp=0.81 risk=4.8389 dev=8.45 fail=0
+('random', 0.2)   15s req=5.60 wp=0.95 risk=10.1378 dev=8.79 fail=0
+('random', 0.4)   15s req=8.52 wp=0.94 risk=2.6122 dev=7.80 fail=0
+('random', 0.6)   15s req=12.10 wp=1.11 risk=0.2622 dev=6.66 fail=0
+('proximity', 3.0)   17s req=7.60 wp=1.08 risk=10.2384 dev=6.57 fail=0
+('proximity', 4.0)   15s req=10.11 wp=1.14 risk=2.8351 dev=5.85 fail=0
+('proximity', 5.0)   14s req=13.39 wp=1.08 risk=1.2088 dev=5.83 fail=0
+N=4    5s infeas=0.017 conflicts=5377 orders=[3300, 2015, 62] edges=1.54 tri=0.12 wp=2.79 slack=0.0006 fail=0
+N=6   12s infeas=0.032 conflicts=15526 orders=[5317, 9078, 1131] edges=3.98 tri=0.65 wp=1.97 slack=0.0025 fail=0
+N=8   28s infeas=0.055 conflicts=35358 orders=[6861, 23178, 5319] edges=7.28 tri=1.47 wp=1.32 slack=0.0086 fail=0
+N=10   48s infeas=0.071 conflicts=56628 orders=[7783, 39049, 9796] edges=11.13 tri=2.62 wp=0.87 slack=0.0150 fail=0
+N=12   82s infeas=0.088 conflicts=84583 orders=[9066, 58449, 17068] edges=15.03 tri=4.04 wp=0.59 slack=0.0290 fail=0
+N=4 D-CBF minsep=1.83 fail=0 wp=1.47 us=11.8
+N=4 Proposed minsep=2.29 fail=0 wp=1.22 us=15.5
+N=8 D-CBF minsep=1.74 fail=0 wp=0.96 us=28.7
+N=8 Proposed minsep=2.24 fail=0 wp=0.83 us=25.7
+N=16 D-CBF minsep=1.66 fail=0 wp=0.56 us=91.2
+N=16 Proposed minsep=2.19 fail=0 wp=0.45 us=92.2
+N=32 D-CBF minsep=1.57 fail=0 wp=0.30 us=494.3
+N=32 Proposed minsep=2.17 fail=0 wp=0.24 us=545.8

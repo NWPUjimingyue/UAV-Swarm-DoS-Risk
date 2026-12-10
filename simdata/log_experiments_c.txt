@@ -1,0 +1,18 @@
+calib m=0.1 Proposed        27s fail= 116 coll=  1 cert=1.2192 slack=0.7696 oracle=0.4493 B0=0.4493 infeas=0.024
+calib m=0.1 J-CBF           25s fail= 852 coll=382 cert=0.4494 slack=0.0000 oracle=0.4498 B0=0.4493 infeas=0.000
+calib m=0.1 D-CBF           26s fail=1741 coll=1079 cert=0.4494 slack=0.0000 oracle=0.6966 B0=0.4493 infeas=0.000
+calib m=0.2 Proposed        32s fail=  12 coll=  0 cert=0.6991 slack=0.4969 oracle=0.2020 B0=0.2019 infeas=0.020
+calib m=0.2 J-CBF           26s fail= 265 coll=101 cert=0.2020 slack=0.0000 oracle=0.2027 B0=0.2019 infeas=0.000
+calib m=0.2 D-CBF           26s fail= 760 coll=426 cert=0.2020 slack=0.0000 oracle=0.3827 B0=0.2019 infeas=0.000
+calib m=0.3 Proposed        27s fail=   0 coll=  0 cert=0.4123 slack=0.3212 oracle=0.0910 B0=0.0907 infeas=0.016
+calib m=0.3 J-CBF           28s fail=  76 coll= 24 cert=0.0908 slack=0.0000 oracle=0.0916 B0=0.0907 infeas=0.000
+calib m=0.3 D-CBF           28s fail= 300 coll=167 cert=0.0908 slack=0.0000 oracle=0.1996 B0=0.0907 infeas=0.000
+calib m=0.4 Proposed        31s fail=   0 coll=  0 cert=0.2500 slack=0.2090 oracle=0.0409 B0=0.0408 infeas=0.012
+calib m=0.4 J-CBF           28s fail=  23 coll=  8 cert=0.0409 slack=0.0000 oracle=0.0413 B0=0.0408 infeas=0.000
+calib m=0.4 D-CBF           29s fail= 122 coll= 66 cert=0.0409 slack=0.0000 oracle=0.1016 B0=0.0408 infeas=0.000
+dt=0.01 J-CBF       37s fail=0 oracle=1.03e-03 cert=0.0112 slack=0.0000 wp=1.88 minsep=1.66 infeas=0.006
+dt=0.01 Proposed    53s fail=0 oracle=7.52e-05 cert=0.0407 slack=0.0071 wp=1.40 minsep=2.15 infeas=0.050
+dt=0.005 J-CBF       68s fail=0 oracle=1.04e-03 cert=0.0112 slack=0.0000 wp=1.92 minsep=1.62 infeas=0.006
+dt=0.005 Proposed    69s fail=0 oracle=7.99e-05 cert=0.0406 slack=0.0070 wp=1.43 minsep=2.14 infeas=0.049
+dt=0.0025 J-CBF      190s fail=0 oracle=1.05e-03 cert=0.0112 slack=0.0000 wp=1.87 minsep=1.64 infeas=0.008
+dt=0.0025 Proposed   188s fail=0 oracle=8.32e-05 cert=0.0408 slack=0.0072 wp=1.38 minsep=2.15 infeas=0.049

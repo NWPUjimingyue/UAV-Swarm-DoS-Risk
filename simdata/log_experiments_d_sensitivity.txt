@@ -1,0 +1,11 @@
+Proposed gam=6               fail=0 coll=0 minsep=2.57 (min 2.30) wp=0.74 oracle=7.37e-06 cert=0.0364 slack=0.0028 infeas=0.053  [48 s]
+Proposed gam=10              fail=0 coll=0 minsep=1.86 (min 1.65) wp=1.60 oracle=8.87e-04 cert=0.0910 slack=0.0574 infeas=0.057  [49 s]
+swarmsim.py:458: RuntimeWarning: overflow encountered in multiply
+  expo = np.minimum(1.0, R_["Bh"] * np.exp(np.minimum(R_["lp"], 700)))
+Proposed gam=12              fail=0 coll=0 minsep=1.70 (min 1.53) wp=1.97 oracle=4.08e-03 cert=1.7502 slack=1.7166 infeas=0.056  [50 s]
+Proposed kap=0.2             fail=0 coll=0 minsep=2.12 (min 1.97) wp=1.36 oracle=1.27e-04 cert=0.0365 slack=0.0029 infeas=0.053  [42 s]
+Proposed kap=0.4             fail=0 coll=0 minsep=2.18 (min 1.96) wp=1.18 oracle=5.50e-05 cert=0.0615 slack=0.0279 infeas=0.061  [45 s]
+Proposed L=4                 fail=0 coll=0 minsep=2.10 (min 1.86) wp=1.34 oracle=1.44e-04 cert=0.0573 slack=0.0237 infeas=0.062  [42 s]
+Proposed L=16                fail=0 coll=0 minsep=2.22 (min 1.99) wp=1.17 oracle=4.35e-05 cert=0.0412 slack=0.0076 infeas=0.055  [45 s]
+Proposed c=2e-06             fail=0 coll=0 minsep=2.43 (min 2.15) wp=0.97 oracle=9.13e-06 cert=0.0042 slack=0.0009 infeas=0.059  [44 s]
+Proposed c=0.0002            fail=0 coll=0 minsep=1.87 (min 1.70) wp=1.54 oracle=7.17e-04 cert=0.4068 slack=0.0708 infeas=0.049  [42 s]

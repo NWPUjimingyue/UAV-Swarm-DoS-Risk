@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+wemuav/
+tables/
+numbers.txt
+figs/fig_*_preview.png

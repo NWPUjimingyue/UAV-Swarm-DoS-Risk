@@ -1,0 +1,15 @@
+ORCA-1.0         coll=  0 fail= 20 minsep=0.92 (min 0.82) wp=3.60 oracle=2.39e+00 cert=0.0112 slack=0.0000 infeas=0.000  [48 s]
+ORCA-2.5         coll=  0 fail=  0 minsep=2.34 (min 2.11) wp=1.84 oracle=1.22e-05 cert=0.0112 slack=0.0000 infeas=0.000  [50 s]
+ORCA-1.0+Proposed coll=  0 fail=  0 minsep=2.16 (min 1.92) wp=1.45 oracle=6.78e-05 cert=0.0401 slack=0.0065 infeas=0.050  [96 s]
+ORCA-2.5+Proposed coll=  0 fail=  0 minsep=2.43 (min 2.34) wp=1.50 oracle=8.28e-06 cert=0.0340 slack=0.0004 infeas=0.021  [92 s]
+Traceback (most recent call last):
+  File "experiments_e.py", line 93, in <module>
+    dict(orca=run_orca, stats=run_stats, scal=run_scal)[a]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "experiments_e.py", line 56, in run_stats
+    s3, ab, oc = L("s3_n8"), L("ablation"), L("orca")
+                             ~^^^^^^^^^^^^
+  File "experiments_e.py", line 21, in <lambda>
+    L = lambda n: pickle.load(open(os.path.join(HERE, "simdata", n + ".pkl"), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'simdata/ablation.pkl'

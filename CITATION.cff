@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript below."
+title: "Code for: Online Collision Risk Assessment and Higher-Order Conflicts in Unmanned Aerial Vehicle Swarms under Denial-of-Service Attacks"
+type: software
+license: MIT
+authors:
+  - family-names: Ji
+    given-names: Mingyue
+    affiliation: "School of Automation, Northwestern Polytechnical University"
+  - family-names: Zhao
+    given-names: Dan
+    affiliation: "Potsdam Institute for Climate Impact Research"
+  - family-names: Pan
+    given-names: Quan
+    affiliation: "School of Automation, Northwestern Polytechnical University"
+preferred-citation:
+  type: article
+  title: "Online Collision Risk Assessment and Higher-Order Conflicts in Unmanned Aerial Vehicle Swarms under Denial-of-Service Attacks"
+  authors:
+    - family-names: Ji
+      given-names: Mingyue
+    - family-names: Zhao
+      given-names: Dan
+    - family-names: Pan
+      given-names: Quan
+  journal: "Reliability Engineering & System Safety"
+  status: submitted
+  year: 2026
